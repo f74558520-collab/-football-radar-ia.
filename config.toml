@@ -1,0 +1,5 @@
+project_id = "football-radar-ia"
+
+[functions.football-fixtures]
+verify_jwt = false
+entrypoint = "./functions/football-fixtures/index.ts"
